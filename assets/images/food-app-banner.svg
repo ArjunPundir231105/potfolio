@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c120c" />
+      <stop offset="50%" stop-color="#1e1814" />
+      <stop offset="100%" stop-color="#0a0705" />
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <linearGradient id="kotlinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7f52ff" />
+      <stop offset="100%" stop-color="#e24462" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgGrad4)" />
+
+  <!-- Mobile Frame Mockup -->
+  <g transform="translate(290, 45)">
+    <!-- Phone Body -->
+    <rect width="220" height="360" rx="30" fill="#0f172a" stroke="rgba(249, 115, 22, 0.5)" stroke-width="2" />
+    <!-- Dynamic Island / Notch -->
+    <rect x="75" y="12" width="70" height="14" rx="7" fill="#020617" />
+    <!-- Header -->
+    <text x="25" y="55" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="16" fill="#ffffff">Delicious Food</text>
+    <text x="25" y="70" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#94a3b8">Fast Delivery to Door</text>
+    <!-- Food Item Card 1 -->
+    <rect x="20" y="90" width="180" height="75" rx="12" fill="#1e293b" />
+    <circle cx="55" cy="127" r="24" fill="url(#orangeGrad)" />
+    <text x="55" y="133" font-size="18" text-anchor="middle">🍔</text>
+    <text x="90" y="120" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#ffffff">Gourmet Burger</text>
+    <text x="90" y="138" font-family="'JetBrains Mono', monospace" font-size="12" fill="#f97316">$12.99</text>
+    <!-- Food Item Card 2 -->
+    <rect x="20" y="175" width="180" height="75" rx="12" fill="#1e293b" />
+    <circle cx="55" cy="212" r="24" fill="url(#orangeGrad)" />
+    <text x="55" y="218" font-size="18" text-anchor="middle">🍕</text>
+    <text x="90" y="205" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#ffffff">Artisan Pizza</text>
+    <text x="90" y="223" font-family="'JetBrains Mono', monospace" font-size="12" fill="#f97316">$18.50</text>
+    <!-- Floating Cart Button -->
+    <rect x="20" y="270" width="180" height="42" rx="21" fill="url(#orangeGrad)" />
+    <text x="110" y="296" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#ffffff" text-anchor="middle">View Cart (2 Items)</text>
+  </g>
+
+  <!-- Left Tech Pill -->
+  <g transform="translate(70, 150)">
+    <rect width="180" height="60" rx="14" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(255,255,255,0.1)" />
+    <text x="90" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="14" fill="#ffffff" text-anchor="middle">Jetpack Compose</text>
+    <text x="90" y="46" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7f52ff" text-anchor="middle">Modern Declarative UI</text>
+  </g>
+
+  <!-- Right Architecture Pill -->
+  <g transform="translate(550, 210)">
+    <rect width="180" height="60" rx="14" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(255,255,255,0.1)" />
+    <text x="90" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="14" fill="#ffffff" text-anchor="middle">MVVM + Room DB</text>
+    <text x="90" y="46" font-family="'JetBrains Mono', monospace" font-size="11" fill="#f97316" text-anchor="middle">Offline-First Caching</text>
+  </g>
+
+  <!-- Top Badge -->
+  <rect x="30" y="30" width="170" height="32" rx="16" fill="rgba(249, 115, 22, 0.15)" stroke="rgba(249, 115, 22, 0.4)" />
+  <text x="115" y="51" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#f97316" text-anchor="middle">● Android Native</text>
+</svg>

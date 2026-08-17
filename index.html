@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO & Meta Tags -->
+  <title>Arjun Pundir | Full-Stack Developer &amp; Software Engineer | IIIT Ranchi</title>
+  <meta name="description" content="Portfolio of Arjun Pundir, B.Tech CSE student at IIIT Ranchi and Full-Stack Developer specializing in React, Node.js, Express, Microservices, Real-Time WebRTC, Cloud Systems, and Android." />
+  <meta name="keywords" content="Arjun Pundir, IIIT Ranchi, Full Stack Developer, Software Engineer, Portfolio, React, Node.js, WebRTC, Socket.IO, RabbitMQ, Microservices, Kotlin" />
+  <meta name="author" content="Arjun Pundir" />
+  
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Arjun Pundir | Full-Stack Developer Portfolio" />
+  <meta property="og:description" content="Explore projects, real-time distributed systems, microservices architectures, and technical skills of Arjun Pundir (IIIT Ranchi CSE)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://github.com/ArjunPundir231105/" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/iiitranchi-logo.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Ambient Cosmic Glow Orbs -->
+  <div class="bg-ambient-orb orb-1"></div>
+  <div class="bg-ambient-orb orb-2"></div>
+  <div class="bg-ambient-orb orb-3"></div>
+
+  <!-- Interactive Constellation Particles Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ========================================================================
+       1. NAVBAR
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand" id="nav-brand-logo">
+        <div class="nav-logo-icon">AP</div>
+        <span>Arjun<span class="gradient-text">.dev</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active" id="nav-home">Home</a>
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#experience" class="nav-link" id="nav-experience">Experience</a>
+        <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+        <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+        <a href="#achievements" class="nav-link" id="nav-achievements">Achievements</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-sm btn-primary open-resume-btn" id="nav-resume-btn">
+          <i class="fas fa-file-alt"></i> Resume
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       2. HERO SECTION
+       ======================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge" id="hero-status-badge">
+            <span class="status-dot"></span>
+            <span>Available for SWE &amp; Full-Stack Roles</span>
+          </div>
+
+          <p class="hero-greeting">Hi there, I am</p>
+          <h1 class="hero-title">Arjun <span class="gradient-text">Pundir</span></h1>
+
+          <div class="hero-typewriter-wrapper">
+            <span>I build</span>
+            <span class="hero-typewriter" id="typewriter-text"></span>
+          </div>
+
+          <p class="hero-description">
+            Computer Science undergraduate at <strong>Indian Institute of Information Technology (IIIT) Ranchi</strong>. 
+            Passionate about building scalable <strong>microservices architectures</strong>, real-time <strong>WebRTC / Socket.IO</strong> systems, 
+            and AI-driven applications with robust clean code.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary" id="hero-explore-projects-btn">
+              <i class="fas fa-rocket"></i> Explore Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">
+              <i class="fas fa-paper-plane"></i> Get In Touch
+            </a>
+            <button class="btn btn-outline open-resume-btn" id="hero-view-cv-btn">
+              <i class="fas fa-eye"></i> View Resume
+            </button>
+          </div>
+
+          <div class="hero-social-links">
+            <a href="https://github.com/ArjunPundir231105/" target="_blank" rel="noopener noreferrer" class="social-pill" id="hero-gh-link" aria-label="GitHub Profile">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/arjun-pundir-85b70128a/" target="_blank" rel="noopener noreferrer" class="social-pill" id="hero-li-link" aria-label="LinkedIn Profile">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:arjunpundir231105@gmail.com" class="social-pill" id="hero-mail-link" aria-label="Send Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:+917827461611" class="social-pill" id="hero-phone-link" aria-label="Call Arjun">
+              <i class="fas fa-phone-alt"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Code Window Visual -->
+        <div class="hero-visual reveal-right delay-2">
+          <div class="code-window">
+            <div class="code-window-header">
+              <div class="code-window-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-window-title">developer_profile.json</span>
+              <i class="fas fa-code-branch" style="color: var(--text-muted); font-size: 0.8rem;"></i>
+            </div>
+            <pre class="code-window-body"><code>{
+  <span class="code-prop">"name"</span>: <span class="code-string">"Arjun Pundir"</span>,
+  <span class="code-prop">"education"</span>: <span class="code-string">"B.Tech CSE @ IIIT Ranchi"</span>,
+  <span class="code-prop">"gradYear"</span>: <span class="code-num">2027</span>,
+  <span class="code-prop">"coreFocus"</span>: [
+    <span class="code-string">"Full-Stack Web"</span>,
+    <span class="code-string">"Distributed Microservices"</span>,
+    <span class="code-string">"Real-Time WebRTC"</span>,
+    <span class="code-string">"Cloud &amp; AI Integration"</span>
+  ],
+  <span class="code-prop">"activeProjects"</span>: [
+    <span class="code-string">"KapsoX (WhatsApp AI)"</span>,
+    <span class="code-string">"FilmyFrolic (1000+ Users)"</span>,
+    <span class="code-string">"VayuMandal (Microservices)"</span>
+  ],
+  <span class="code-prop">"status"</span>: <span class="code-string">"Ready to Engineer Solutions 🚀"</span>
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. LIVE STATS COUNTER SECTION
+       ======================================================================== -->
+  <section class="stats-section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal delay-1">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number"><span class="counter-val" data-target="1000">0</span>+</div>
+          <div class="stat-label">Active Users Served</div>
+          <div class="stat-subtext">In production social network</div>
+        </div>
+
+        <div class="stat-card reveal delay-2">
+          <div class="stat-icon"><i class="fas fa-code"></i></div>
+          <div class="stat-number"><span class="counter-val" data-target="200">0</span>+</div>
+          <div class="stat-label">DSA Problems Solved</div>
+          <div class="stat-subtext">LeetCode &amp; Competitive Platforms</div>
+        </div>
+
+        <div class="stat-card reveal delay-3">
+          <div class="stat-icon"><i class="fas fa-bolt"></i></div>
+          <div class="stat-number">&lt;<span class="counter-val" data-target="200">0</span>ms</div>
+          <div class="stat-label">Sub-200ms Latency</div>
+          <div class="stat-subtext">Socket.IO &amp; WebRTC Real-Time</div>
+        </div>
+
+        <div class="stat-card reveal delay-4">
+          <div class="stat-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+          <div class="stat-number"><span class="counter-val" data-target="99.9">0</span>%</div>
+          <div class="stat-label">Cloud Service Uptime</div>
+          <div class="stat-subtext">AWS EC2 &amp; Load Balancing</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. ABOUT & EDUCATION SECTION
+       ======================================================================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fas fa-user"></i> Background</span>
+        <h2 class="section-title">About &amp; <span class="gradient-text">Education</span></h2>
+        <p class="section-subtitle">A fusion of rigorous computer science principles and hands-on full-stack engineering.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Bio Card -->
+        <div class="glass-card reveal-left">
+          <h3 class="card-heading"><i class="fas fa-terminal"></i> Engineering Philosophy</h3>
+          <p class="about-bio">
+            I am a Computer Science undergraduate at <strong>Indian Institute of Information Technology Ranchi</strong> with a deep enthusiasm for building robust, scalable web architectures. 
+            From engineering low-latency real-time video/chat pipelines with <strong>WebRTC &amp; Socket.IO</strong> to designing decoupled microservices backed by <strong>RabbitMQ</strong> and <strong>AWS</strong>, I thrive at solving challenging backend and frontend engineering hurdles.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight-item">
+              <div class="highlight-icon"><i class="fas fa-cubes"></i></div>
+              <div class="highlight-text">
+                <h4>Distributed Systems &amp; Microservices</h4>
+                <p>Architecting decoupled services with RabbitMQ queues, REST APIs, and Docker on AWS.</p>
+              </div>
+            </div>
+
+            <div class="about-highlight-item">
+              <div class="highlight-icon"><i class="fas fa-shield-alt"></i></div>
+              <div class="highlight-text">
+                <h4>Secure Auth &amp; Performance Tuning</h4>
+                <p>JWT, RBAC security, database query indexing, reducing unauthorized access by 90% and latency by 45%.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education Card -->
+        <div class="glass-card reveal-right delay-1">
+          <h3 class="card-heading"><i class="fas fa-graduation-cap"></i> Academic Degree</h3>
+          
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem;">
+            <img src="assets/images/iiitranchi-logo.svg" alt="IIIT Ranchi Logo" style="width: 54px; height: 54px;" />
+            <div>
+              <span class="edu-badge-tag">2023 — 2027</span>
+              <h4 class="edu-institute">Indian Institute of Information Technology, Ranchi</h4>
+            </div>
+          </div>
+
+          <p class="edu-degree">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</p>
+
+          <div class="edu-meta-grid">
+            <div class="edu-meta-box">
+              <div class="edu-meta-label">Cumulative GPA</div>
+              <div class="edu-meta-val gradient-text">7.65 / 10.0</div>
+            </div>
+            <div class="edu-meta-box">
+              <div class="edu-meta-label">Student Roll No.</div>
+              <div class="edu-meta-val">2023UG1055</div>
+            </div>
+          </div>
+
+          <h5 style="font-size: 0.9rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 1.25rem;">
+            Core Computer Science Coursework
+          </h5>
+          <div class="coursework-tags">
+            <span class="course-tag">Data Structures &amp; Algorithms</span>
+            <span class="course-tag">Object-Oriented Programming (OOP)</span>
+            <span class="course-tag">Database Management Systems (DBMS)</span>
+            <span class="course-tag">Operating Systems (OS)</span>
+            <span class="course-tag">Computer Networks (CN)</span>
+            <span class="course-tag">System Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. EXPERIENCE TIMELINE
+       ======================================================================== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fas fa-briefcase"></i> Career Journey</span>
+        <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+        <p class="section-subtitle">Real-world production engineering, feature development, and infrastructure scaling.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Junior Full-Stack Developer</h3>
+                <div class="timeline-company">
+                  <i class="fas fa-building"></i> KrishLabs
+                  <span style="color: var(--text-muted); font-size: 0.9rem;">(Remote Internship)</span>
+                </div>
+              </div>
+              <span class="timeline-date"><i class="far fa-calendar-alt"></i> March 2026 — June 2026</span>
+            </div>
+
+            <div class="timeline-bullets">
+              <div class="timeline-bullet">
+                <i class="fas fa-check-circle"></i>
+                <div>Built and deployed a high-performance <strong>social networking platform</strong> for <strong>1,000+ users</strong> using <strong>React</strong>, <strong>Node.js</strong>, <strong>Express.js</strong>, <strong>MongoDB</strong>, <strong>Socket.IO</strong>, and <strong>WebRTC</strong>.</div>
+              </div>
+
+              <div class="timeline-bullet">
+                <i class="fas fa-check-circle"></i>
+                <div>Implemented <strong>JWT Authentication</strong>, <strong>RBAC</strong>, email verification, password reset, and session management, reducing unauthorized access by <strong>90%</strong>.</div>
+              </div>
+
+              <div class="timeline-bullet">
+                <i class="fas fa-check-circle"></i>
+                <div>Developed <strong>real-time messaging</strong>, media sharing, and <strong>video/audio calling</strong> with <strong>Socket.IO</strong> and <strong>WebRTC</strong>, achieving sub-<strong>200 ms</strong> latency.</div>
+              </div>
+
+              <div class="timeline-bullet">
+                <i class="fas fa-check-circle"></i>
+                <div>Engineered Instagram-like features including posts, comments, likes, follow/unfollow, profiles, and block/unblock, improving user engagement by <strong>40%</strong>.</div>
+              </div>
+            </div>
+
+            <div class="timeline-tags">
+              <span class="tech-badge">React.js</span>
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Express.js</span>
+              <span class="tech-badge">MongoDB</span>
+              <span class="tech-badge">Socket.IO</span>
+              <span class="tech-badge">WebRTC</span>
+              <span class="tech-badge">JWT &amp; RBAC</span>
+              <span class="tech-badge">REST APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. FEATURED PROJECTS SHOWCASE
+       ======================================================================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fas fa-code-branch"></i> Portfolio Showcase</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Production-ready applications, AI integrations, microservices, and mobile apps.</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all" id="filter-all">
+          <i class="fas fa-border-all"></i> All Projects
+        </button>
+        <button class="filter-btn" data-filter="ai-cloud" id="filter-ai-cloud">
+          <i class="fas fa-brain"></i> AI &amp; Cloud Systems
+        </button>
+        <button class="filter-btn" data-filter="fullstack" id="filter-fullstack">
+          <i class="fas fa-laptop-code"></i> Full-Stack Web
+        </button>
+        <button class="filter-btn" data-filter="mobile" id="filter-mobile">
+          <i class="fab fa-android"></i> Mobile &amp; Android
+        </button>
+      </div>
+
+      <!-- Dynamic Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+        <!-- Rendered via js/main.js & js/projects-data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. SKILLS MATRIX
+       ======================================================================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fas fa-tools"></i> Technical Expertise</span>
+        <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+        <p class="section-subtitle">A versatile toolkit spanning modern full-stack development, cloud infra, and CS foundations.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Languages -->
+        <div class="skill-category-card reveal delay-1">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+            <h3 class="skill-cat-title">Programming Languages</h3>
+          </div>
+          <div class="skill-items-list">
+            <span class="skill-chip"><i class="fab fa-java"></i> Java</span>
+            <span class="skill-chip"><i class="fab fa-android"></i> Kotlin</span>
+            <span class="skill-chip"><i class="fas fa-terminal"></i> C++</span>
+            <span class="skill-chip"><i class="fab fa-js"></i> JavaScript (ES6+)</span>
+            <span class="skill-chip"><i class="fab fa-js-square"></i> TypeScript</span>
+            <span class="skill-chip"><i class="fas fa-database"></i> SQL</span>
+          </div>
+        </div>
+
+        <!-- Frameworks & Libraries -->
+        <div class="skill-category-card reveal delay-2">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fab fa-react"></i></div>
+            <h3 class="skill-cat-title">Frameworks &amp; Libraries</h3>
+          </div>
+          <div class="skill-items-list">
+            <span class="skill-chip"><i class="fab fa-react"></i> React.js</span>
+            <span class="skill-chip"><i class="fab fa-react"></i> React Native</span>
+            <span class="skill-chip"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="skill-chip"><i class="fas fa-server"></i> Express.js</span>
+            <span class="skill-chip"><i class="fab fa-android"></i> Jetpack Compose</span>
+            <span class="skill-chip"><i class="fas fa-bolt"></i> Socket.IO</span>
+            <span class="skill-chip"><i class="fas fa-video"></i> WebRTC</span>
+            <span class="skill-chip"><i class="fas fa-key"></i> JWT Auth</span>
+          </div>
+        </div>
+
+        <!-- Cloud & Databases -->
+        <div class="skill-category-card reveal delay-3">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fas fa-cloud"></i></div>
+            <h3 class="skill-cat-title">Cloud &amp; Databases</h3>
+          </div>
+          <div class="skill-items-list">
+            <span class="skill-chip"><i class="fas fa-leaf"></i> MongoDB</span>
+            <span class="skill-chip"><i class="fas fa-database"></i> MySQL</span>
+            <span class="skill-chip"><i class="fas fa-database"></i> PostgreSQL</span>
+            <span class="skill-chip"><i class="fas fa-fire"></i> Firebase</span>
+            <span class="skill-chip"><i class="fab fa-aws"></i> AWS EC2 &amp; LB</span>
+            <span class="skill-chip"><i class="fab fa-docker"></i> Docker</span>
+            <span class="skill-chip"><i class="fas fa-envelope-open-text"></i> RabbitMQ</span>
+          </div>
+        </div>
+
+        <!-- Developer Tools & AI -->
+        <div class="skill-category-card reveal delay-4">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fas fa-robot"></i></div>
+            <h3 class="skill-cat-title">Tools &amp; AI Integrations</h3>
+          </div>
+          <div class="skill-items-list">
+            <span class="skill-chip"><i class="fab fa-github"></i> Git / GitHub</span>
+            <span class="skill-chip"><i class="fas fa-code"></i> VS Code</span>
+            <span class="skill-chip"><i class="fab fa-android"></i> Android Studio</span>
+            <span class="skill-chip"><i class="fas fa-paper-plane"></i> Postman</span>
+            <span class="skill-chip"><i class="fab fa-figma"></i> Figma</span>
+            <span class="skill-chip"><i class="fas fa-brain"></i> OpenAI &amp; Gemini APIs</span>
+            <span class="skill-chip"><i class="fas fa-laptop-code"></i> GitHub Copilot</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. ACHIEVEMENTS & CODING PROFILES
+       ======================================================================== -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fas fa-trophy"></i> Milestones</span>
+        <h2 class="section-title">Competitive <span class="gradient-text">Achievements</span></h2>
+        <p class="section-subtitle">Consistent problem-solving rigor across global algorithmic competitive platforms.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <!-- LeetCode -->
+        <div class="achievement-card reveal delay-1">
+          <div class="achievement-icon-box ach-leetcode">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3 class="achievement-title">LeetCode</h3>
+          <div class="achievement-stat">200+ Solved</div>
+          <p class="achievement-desc">
+            Mastered 200+ core algorithmic problems across Dynamic Programming, Graph Traversals, Trees, Stacks, and Hash Maps.
+          </p>
+        </div>
+
+        <!-- Codeforces -->
+        <div class="achievement-card reveal delay-2">
+          <div class="achievement-icon-box ach-codeforces">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3 class="achievement-title">Codeforces</h3>
+          <div class="achievement-stat">1100+ Rating</div>
+          <p class="achievement-desc">
+            Active contest competitor in Div 2 / Div 3 rated rounds, demonstrating rapid analytical thinking under tight time constraints.
+          </p>
+        </div>
+
+        <!-- CodeChef -->
+        <div class="achievement-card reveal delay-3">
+          <div class="achievement-icon-box ach-codechef">
+            <i class="fas fa-star"></i>
+          </div>
+          <h3 class="achievement-title">CodeChef</h3>
+          <div class="achievement-stat">2★ Star Coder</div>
+          <p class="achievement-desc">
+            Earned 2-Star status with strong problem-solving proficiency in greedy algorithms, number theory, and search strategies.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. CONTACT SECTION
+       ======================================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag"><i class="fas fa-envelope-open-text"></i> Let's Connect</span>
+        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">Open to software engineering roles, internship opportunities, and exciting collaborative projects.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Contact Details Card -->
+        <div class="contact-info-card reveal-left">
+          <div>
+            <h3 class="card-heading" style="margin-bottom: 0.5rem;"><i class="fas fa-address-card"></i> Contact Information</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">Feel free to reach out directly via email, phone, or LinkedIn.</p>
+          </div>
+
+          <div class="contact-direct-list">
+            <!-- Email 1 (Personal) -->
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-item-text">
+                  <span>Personal Email</span>
+                  <a href="mailto:arjunpundir231105@gmail.com">arjunpundir231105@gmail.com</a>
+                </div>
+              </div>
+              <button class="copy-btn copy-trigger" data-copy="arjunpundir231105@gmail.com" title="Copy Email">
+                <i class="far fa-copy"></i> Copy
+              </button>
+            </div>
+
+            <!-- Email 2 (Academic) -->
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-item-icon"><i class="fas fa-university"></i></div>
+                <div class="contact-item-text">
+                  <span>Institute Email</span>
+                  <a href="mailto:arjun.2023ug1055@iiitranchi.ac.in">arjun.2023ug1055@iiitranchi.ac.in</a>
+                </div>
+              </div>
+              <button class="copy-btn copy-trigger" data-copy="arjun.2023ug1055@iiitranchi.ac.in" title="Copy Institute Email">
+                <i class="far fa-copy"></i> Copy
+              </button>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="contact-item-text">
+                  <span>Phone / WhatsApp</span>
+                  <a href="tel:+917827461611">+91 7827461611</a>
+                </div>
+              </div>
+              <button class="copy-btn copy-trigger" data-copy="+917827461611" title="Copy Phone Number">
+                <i class="far fa-copy"></i> Copy
+              </button>
+            </div>
+
+            <!-- Profiles -->
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-item-icon"><i class="fab fa-github"></i></div>
+                <div class="contact-item-text">
+                  <span>GitHub Profile</span>
+                  <a href="https://github.com/ArjunPundir231105/" target="_blank" rel="noopener noreferrer">github.com/ArjunPundir231105</a>
+                </div>
+              </div>
+              <a href="https://github.com/ArjunPundir231105/" target="_blank" rel="noopener noreferrer" class="copy-btn">
+                <i class="fas fa-external-link-alt"></i> Open
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-left">
+                <div class="contact-item-icon"><i class="fab fa-linkedin-in"></i></div>
+                <div class="contact-item-text">
+                  <span>LinkedIn Profile</span>
+                  <a href="https://www.linkedin.com/in/arjun-pundir-85b70128a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/arjun-pundir</a>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/in/arjun-pundir-85b70128a/" target="_blank" rel="noopener noreferrer" class="copy-btn">
+                <i class="fas fa-external-link-alt"></i> Open
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Contact Form -->
+        <div class="contact-form-card reveal-right delay-1">
+          <h3 class="card-heading"><i class="fas fa-paper-plane"></i> Send a Direct Message</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem;">
+            Have a project or opportunity? Drop your note below and I'll get back to you promptly.
+          </p>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="form-name" class="form-label">Your Full Name *</label>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Alex Morgan" required />
+            </div>
+
+            <div class="form-group">
+              <label for="form-email" class="form-label">Your Email Address *</label>
+              <input type="email" id="form-email" class="form-input" placeholder="e.g. alex@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject" class="form-label">Subject</label>
+              <input type="text" id="form-subject" class="form-input" placeholder="e.g. Software Engineering Opportunity" />
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Message *</label>
+              <textarea id="form-message" class="form-textarea" placeholder="Hello Arjun, I'd love to connect regarding..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="width: 100%;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       10. FOOTER
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-text">
+        &copy; 2026 <strong>Arjun Pundir</strong>. Built with precision, performance, and dark cosmic aesthetics.
+      </div>
+      <div style="display: flex; align-items: center; gap: 1.25rem;">
+        <button class="open-resume-btn" style="color: var(--accent-cyan); font-size: 0.9rem; font-weight: 600;">
+          <i class="fas fa-file-alt"></i> Resume
+        </button>
+        <a href="#hero" class="back-to-top" id="back-to-top-btn" aria-label="Back to Top">
+          <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       11. PROJECT DETAILS MODAL
+       ======================================================================== -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-container">
+      <button class="modal-close modal-close-trigger" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div id="project-modal-content">
+        <!-- Populated via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       12. INTERACTIVE RESUME MODAL (LATEX MIRROR)
+       ======================================================================== -->
+  <div class="modal-overlay" id="resume-modal">
+    <div class="modal-container" style="max-width: 960px; max-height: 94vh;">
+      <button class="modal-close modal-close-trigger" aria-label="Close resume modal">
+        <i class="fas fa-times"></i>
+      </button>
+      
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+        <div style="display: flex; align-items: center; gap: 0.5rem;">
+          <span class="status-badge"><i class="fas fa-file-pdf"></i> Verified CV</span>
+          <h3 style="font-size: 1.25rem;">Arjun Pundir — Curriculum Vitae</h3>
+        </div>
+        <div style="display: flex; gap: 0.75rem;">
+          <button class="btn btn-sm btn-primary" id="print-resume-btn">
+            <i class="fas fa-print"></i> Print / Save PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Printable Clean LaTeX Mirror Document -->
+      <div class="resume-paper" id="resume-document">
+        <!-- Header -->
+        <div class="resume-header">
+          <div>
+            <h1 style="font-size: 1.8rem; font-weight: 800; color: #0f172a; margin-bottom: 0.2rem;">Arjun Pundir</h1>
+            <p style="color: #475569; font-size: 0.95rem; font-weight: 600;">
+              B.Tech in Computer Science and Engineering | Roll No: 2023UG1055
+            </p>
+            <p style="color: #64748b; font-size: 0.9rem;">
+              Indian Institute of Information Technology (IIIT), Ranchi
+            </p>
+          </div>
+          <div style="text-align: right; font-size: 0.88rem; color: #334155; line-height: 1.5;">
+            <div><i class="fas fa-phone-alt"></i> +91-7827461611</div>
+            <div><i class="fas fa-envelope"></i> arjunpundir231105@gmail.com</div>
+            <div><i class="fas fa-envelope"></i> arjun.2023ug1055@iiitranchi.ac.in</div>
+            <div><i class="fab fa-github"></i> github.com/ArjunPundir231105</div>
+            <div><i class="fab fa-linkedin"></i> linkedin.com/in/arjun-pundir-85b70128a</div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <h2 class="resume-section-title">Education</h2>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.25rem;">
+          <div>
+            <strong>Indian Institute of Information Technology Ranchi</strong> — <em>B.Tech in CSE</em>
+          </div>
+          <div><strong>CGPA: 7.65</strong> | <em>2023 — 2027</em></div>
+        </div>
+
+        <!-- Technical Skills -->
+        <h2 class="resume-section-title">Technical Skills</h2>
+        <ul style="font-size: 0.9rem; color: #334155; line-height: 1.6; list-style: disc; padding-left: 1.25rem;">
+          <li><strong>Languages:</strong> Java, Kotlin, C++, JavaScript, TypeScript, SQL</li>
+          <li><strong>Frameworks:</strong> React.js, React Native, Node.js, Express.js, Jetpack Compose, REST APIs, JWT, Socket.IO, WebRTC</li>
+          <li><strong>Developer Tools:</strong> Git, GitHub, VS Code, Android Studio, Postman, Figma, Room, Retrofit</li>
+          <li><strong>Cloud / Databases:</strong> MongoDB, MySQL, PostgreSQL, Firebase, AWS EC2, Load Balancers, Docker, RabbitMQ</li>
+          <li><strong>AI Tools:</strong> OpenAI API, Gemini API, GitHub Copilot, ChatGPT</li>
+          <li><strong>Coursework:</strong> Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks</li>
+        </ul>
+
+        <!-- Experience -->
+        <h2 class="resume-section-title">Experience</h2>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.25rem;">
+          <div>
+            <strong>KrishLabs</strong> — <em>Junior Full-Stack Developer (Remote)</em>
+          </div>
+          <div><em>March 2026 — June 2026</em></div>
+        </div>
+        <ul style="font-size: 0.9rem; color: #334155; line-height: 1.5; list-style: disc; padding-left: 1.25rem; margin-top: 0.35rem;">
+          <li>Built and deployed a social networking platform for <strong>1,000+ users</strong> using React, Node.js, Express.js, MongoDB, Socket.IO, and WebRTC.</li>
+          <li>Implemented <strong>JWT Authentication</strong>, RBAC, email verification, password reset, and session management, reducing unauthorized access by 90%.</li>
+          <li>Developed real-time messaging, media sharing, and video/audio calling with Socket.IO and WebRTC, achieving sub-200 ms latency.</li>
+          <li>Built Instagram-like features including posts, comments, likes, follow/unfollow, profiles, and block/unblock functionality, improving engagement by 40%.</li>
+        </ul>
+
+        <!-- Projects -->
+        <h2 class="resume-section-title">Personal Projects</h2>
+        
+        <!-- KapsoX -->
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 0.5rem;">
+          <div>
+            <strong>KapsoX — AI-Powered WhatsApp Automation Platform</strong> | <em>React, Node, MongoDB, RabbitMQ, OpenAI API, AWS</em>
+          </div>
+          <div><em>Jan 2026</em></div>
+        </div>
+        <ul style="font-size: 0.88rem; color: #334155; line-height: 1.45; list-style: disc; padding-left: 1.25rem; margin-top: 0.2rem;">
+          <li>Built a microservices-based WhatsApp automation platform with AI assistants, shared inbox, and workflow automation.</li>
+          <li>Integrated WhatsApp Cloud API, RabbitMQ, and Socket.IO for real-time messaging, automated workflows, and asynchronous event processing.</li>
+          <li>Implemented JWT Authentication, RBAC, AI-powered chat using OpenAI API, and deployed on AWS with Docker.</li>
+        </ul>
+
+        <!-- FilmyFrolic -->
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 0.5rem;">
+          <div>
+            <strong>FilmyFrolic — Social Media Platform</strong> | <em>React.js, Node.js, Express.js, MongoDB, Socket.IO, WebRTC</em>
+          </div>
+          <div><em>May 2025</em></div>
+        </div>
+        <ul style="font-size: 0.88rem; color: #334155; line-height: 1.45; list-style: disc; padding-left: 1.25rem; margin-top: 0.2rem;">
+          <li>Built a full-stack social networking platform for 1,000+ users using React.js, Node.js, Express.js, and MongoDB.</li>
+          <li>Implemented JWT Authentication, RBAC, email verification, and developed 20+ REST APIs, reducing response time by 45%.</li>
+          <li>Integrated Socket.IO and WebRTC for real-time chat and video/audio calling with sub-200 ms latency, increasing user engagement by 40%.</li>
+        </ul>
+
+        <!-- VayuMandal -->
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 0.5rem;">
+          <div>
+            <strong>VayuMandal — Flight Booking System</strong> | <em>Node.js, Express.js, MongoDB/MySQL, RabbitMQ, AWS, Gemini API</em>
+          </div>
+          <div><em>Aug 2026</em></div>
+        </div>
+        <ul style="font-size: 0.88rem; color: #334155; line-height: 1.45; list-style: disc; padding-left: 1.25rem; margin-top: 0.2rem;">
+          <li>Developed a microservices-based flight booking system with 5+ independent services using Node.js, Express.js, MongoDB/MySQL, and REST APIs.</li>
+          <li>Implemented JWT Authentication, RBAC, and integrated RabbitMQ, optimizing 15+ REST APIs to reduce booking processing time by 40%.</li>
+          <li>Deployed services on AWS with load balancing and auto-scaling, achieving 99.9% availability during testing.</li>
+        </ul>
+
+        <!-- Achievements -->
+        <h2 class="resume-section-title">Achievements</h2>
+        <ul style="font-size: 0.88rem; color: #334155; line-height: 1.5; list-style: disc; padding-left: 1.25rem;">
+          <li><strong>LeetCode:</strong> Solved 200+ Data Structures and Algorithms problems.</li>
+          <li><strong>Codeforces:</strong> Achieved 1100+ Rating through regular participation in rated contests.</li>
+          <li><strong>CodeChef:</strong> Earned 2-Star rating with strong problem-solving skills in algorithms and data structures.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Scripts -->
+  <script src="js/projects-data.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/typing.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
